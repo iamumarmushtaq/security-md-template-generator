@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "security-md-template-generator"
+version = "0.1.0"
+description = "Write a tailored SECURITY.md from a few flags, or lint an existing one."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["security-policy", "vulnerability-disclosure", "open-source", "github", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/security-md-template-generator"
+
+[project.scripts]
+security-md-template-generator = "security_md_template_generator:main"
+
+[tool.setuptools]
+py-modules = ["security_md_template_generator"]
